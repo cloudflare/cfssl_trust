@@ -1034,21 +1034,6 @@ Details:
 	Basic constraints: valid, is a CA certificate
 	SANs (0):
 CERTIFICATE
-Subject: /SSC Root CA B/C=LT/O=Skaitmeninio sertifikavimo
-    centras/OU=Certification Authority
-Issuer: /SSC Root CA B/C=LT/O=Skaitmeninio sertifikavimo
-    centras/OU=Certification Authority
-	Signature algorithm: RSA / SHA1
-Details:
-	Public key: RSA-4096
-	Serial number: 253314053512922349389870931017803761983
-	SKI: 9C:03:F0:A8:D2:98:72:68:AE:F2:ED:E0:4F:E2:85:0E:B2:25:4E:CF
-	Valid from: 2006-12-27T12:22:50+0000
-	     until: 2026-12-25T12:08:26+0000
-	Key usages: cert sign, crl sign
-	Basic constraints: valid, is a CA certificate
-	SANs (0):
-CERTIFICATE
 Subject: /C=GB/O=Trustis Limited/OU=Trustis EVS Root CA
 Issuer: /C=GB/O=Trustis Limited/OU=Trustis EVS Root CA
 	Signature algorithm: RSA / SHA1
