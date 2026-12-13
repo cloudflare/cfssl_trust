@@ -822,54 +822,6 @@ Details:
 	Basic constraints: valid, is a CA certificate
 	SANs (0):
 CERTIFICATE
-Subject: /ACCVCA-110/C=ES/O=ACCV/OU=PKIACCV
-Issuer: /ACCVRAIZ1/C=ES/O=ACCV/OU=PKIACCV
-	Signature algorithm: RSA / SHA1
-Details:
-	Public key: RSA-4096
-	Serial number: 2367878857421211669
-	AKI: D2:87:B4:E3:DF:37:27:93:55:F6:56:EA:81:E5:36:CC:8C:1E:3F:BD
-	SKI: 92:52:AE:46:6D:5B:BD:BE:85:C1:B3:61:47:A8:FF:B7:D9:93:C0:0E
-	Valid from: 2011-10-13T11:22:04+0000
-	     until: 2026-12-31T23:59:00+0000
-	Key usages: cert sign, crl sign
-	Basic constraints: valid, is a CA certificate
-	SANs (0):
-	OCSP server:
-		- http://ocsp.accv.es
-CERTIFICATE
-Subject: /ACCVCA-120/C=ES/O=ACCV/OU=PKIACCV
-Issuer: /ACCVRAIZ1/C=ES/O=ACCV/OU=PKIACCV
-	Signature algorithm: RSA / SHA1
-Details:
-	Public key: RSA-4096
-	Serial number: 7242567391183044774
-	AKI: D2:87:B4:E3:DF:37:27:93:55:F6:56:EA:81:E5:36:CC:8C:1E:3F:BD
-	SKI: E8:40:9B:8E:FB:66:3F:C1:44:D8:A1:DF:D4:4A:81:42:08:17:CB:E5
-	Valid from: 2011-10-13T14:55:04+0000
-	     until: 2026-12-31T23:59:00+0000
-	Key usages: cert sign, crl sign
-	Basic constraints: valid, is a CA certificate
-	SANs (1): email:accv@accv.es
-	OCSP server:
-		- http://ocsp.accv.es
-CERTIFICATE
-Subject: /ACCVCA-130/C=ES/O=ACCV/OU=PKIACCV
-Issuer: /ACCVRAIZ1/C=ES/O=ACCV/OU=PKIACCV
-	Signature algorithm: RSA / SHA1
-Details:
-	Public key: RSA-4096
-	Serial number: 5870297694814646022
-	AKI: D2:87:B4:E3:DF:37:27:93:55:F6:56:EA:81:E5:36:CC:8C:1E:3F:BD
-	SKI: E5:27:FD:0C:58:B7:60:C1:53:57:86:2D:FB:56:03:8B:FE:9F:C5:B2
-	Valid from: 2011-10-14T10:07:28+0000
-	     until: 2026-12-31T23:59:00+0000
-	Key usages: cert sign, crl sign
-	Basic constraints: valid, is a CA certificate
-	SANs (1): email:accv@accv.es
-	OCSP server:
-		- http://ocsp.accv.es
-CERTIFICATE
 Subject: /Trend Micro CA/C=US/O=Trend Micro Inc
 Issuer: /AffirmTrust Networking/C=US/O=AffirmTrust
 	Signature algorithm: RSA / SHA1
@@ -2849,38 +2801,6 @@ Details:
 	OCSP server:
 		- http://ocsp.camerfirma.com
 CERTIFICATE
-Subject: /ACCVCA-130/C=ES/O=ACCV/OU=PKIACCV
-Issuer: /ACCVRAIZ1/C=ES/O=ACCV/OU=PKIACCV
-	Signature algorithm: RSA / SHA256
-Details:
-	Public key: RSA-4096
-	Serial number: 6022689390316330646
-	AKI: D2:87:B4:E3:DF:37:27:93:55:F6:56:EA:81:E5:36:CC:8C:1E:3F:BD
-	SKI: E5:27:FD:0C:58:B7:60:C1:53:57:86:2D:FB:56:03:8B:FE:9F:C5:B2
-	Valid from: 2015-01-15T10:23:24+0000
-	     until: 2026-12-31T23:59:00+0000
-	Key usages: cert sign, crl sign
-	Basic constraints: valid, is a CA certificate
-	SANs (1): email:accv@accv.es
-	OCSP server:
-		- http://ocsp.accv.es
-CERTIFICATE
-Subject: /ACCVCA-120/C=ES/O=ACCV/OU=PKIACCV
-Issuer: /ACCVRAIZ1/C=ES/O=ACCV/OU=PKIACCV
-	Signature algorithm: RSA / SHA256
-Details:
-	Public key: RSA-4096
-	Serial number: 4753158885672534199
-	AKI: D2:87:B4:E3:DF:37:27:93:55:F6:56:EA:81:E5:36:CC:8C:1E:3F:BD
-	SKI: E8:40:9B:8E:FB:66:3F:C1:44:D8:A1:DF:D4:4A:81:42:08:17:CB:E5
-	Valid from: 2015-01-27T14:06:42+0000
-	     until: 2026-12-31T23:59:00+0000
-	Key usages: cert sign, crl sign
-	Basic constraints: valid, is a CA certificate
-	SANs (1): email:accv@accv.es
-	OCSP server:
-		- http://ocsp.accv.es
-CERTIFICATE
 Subject: /FR03/C=FR/O=DHIMYOTIS/OU=0002 48146308100036
 Issuer: /Certigna Root CA/C=FR/O=Dhimyotis/OU=0002 48146308100036
 	Signature algorithm: RSA / SHA256
@@ -2966,22 +2886,6 @@ Details:
 		http://repository.certum.pl/ctnca.cer
 	OCSP server:
 		- http://subca.ocsp-certum.com
-CERTIFICATE
-Subject: /ACCVCA-110/C=ES/O=ACCV/OU=PKIACCV
-Issuer: /ACCVRAIZ1/C=ES/O=ACCV/OU=PKIACCV
-	Signature algorithm: RSA / SHA256
-Details:
-	Public key: RSA-4096
-	Serial number: 3707946637220933198
-	AKI: D2:87:B4:E3:DF:37:27:93:55:F6:56:EA:81:E5:36:CC:8C:1E:3F:BD
-	SKI: 92:52:AE:46:6D:5B:BD:BE:85:C1:B3:61:47:A8:FF:B7:D9:93:C0:0E
-	Valid from: 2015-05-07T12:25:39+0000
-	     until: 2026-12-31T23:59:00+0000
-	Key usages: cert sign, crl sign
-	Basic constraints: valid, is a CA certificate
-	SANs (1): email:accv@accv.es
-	OCSP server:
-		- http://ocsp.accv.es
 CERTIFICATE
 Subject: /Actalis Extended Validation Server CA G1/C=IT/O=Actalis
     S.p.A./03358520967/L=Milano/ST=Milano
