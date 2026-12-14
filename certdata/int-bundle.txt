@@ -22837,3 +22837,91 @@ Details:
 	SANs (0):
 	1 AIA:
 		http://x1.i.lencr.org/
+CERTIFICATE
+Subject: /Sectigo Public Server Authentication CA DV E29/C=GB/O=Sectigo
+    Limited
+Issuer: /Sectigo Public Server Authentication Root E46/C=GB/O=Sectigo Limited
+	Signature algorithm: ECDSA / SHA384
+Details:
+	Public key: ECDSA-secp384r1
+	Serial number: 197867449504418653695088623837059008249
+	AKI: D1:22:DA:4C:59:F1:4B:5F:26:38:AA:9D:D6:EE:EB:0D:C3:FB:A9:61
+	SKI: 42:38:8B:33:D4:87:EF:B6:10:2D:13:16:39:94:FD:08:0F:9A:35:2C
+	Valid from: 2026-12-04T00:00:00+0000
+	     until: 2029-12-03T23:59:59+0000
+	Key usages: cert sign, crl sign, digital signature
+	Extended usages: server auth
+	Basic constraints: valid, is a CA certificate, max path length 0
+	SANs (0):
+	1 AIA:
+		http://crt.sectigo.com/SectigoPublicServerAuthenticationRootE46.p7c
+	OCSP server:
+		- http://ocsp.sectigo.com
+CERTIFICATE
+Subject: /Cloudflare TLS Issuing ECC CA 5/C=US/O=SSL Corporation
+Issuer: /SSL.com TLS Transit ECC CA R2/C=US/O=SSL Corporation
+	Signature algorithm: ECDSA / SHA384
+Details:
+	Public key: ECDSA-secp384r1
+	Serial number: 145611751303057195753073761313418615546
+	AKI: 32:A2:C7:D8:58:8B:FF:7F:C0:3C:F2:55:69:33:EC:CE:CC:1F:BC:97
+	SKI: 7F:0C:66:2A:EF:76:65:A5:FA:BD:E6:18:94:21:6D:9F:44:D7:22:D1
+	Valid from: 2026-12-08T16:01:27+0000
+	     until: 2036-12-05T16:01:26+0000
+	Key usages: cert sign, crl sign, digital signature
+	Extended usages: server auth
+	Basic constraints: valid, is a CA certificate, max path length 0
+	SANs (0):
+	1 AIA:
+		http://cert.ssl.com/SSL.com-TLS-T-ECC-R2.cer
+CERTIFICATE
+Subject: /Cloudflare TLS Issuing ECC CA 6/C=US/O=SSL Corporation
+Issuer: /SSL.com TLS Transit ECC CA R2/C=US/O=SSL Corporation
+	Signature algorithm: ECDSA / SHA384
+Details:
+	Public key: ECDSA-secp384r1
+	Serial number: 60301055747696335817725564956547325439
+	AKI: 32:A2:C7:D8:58:8B:FF:7F:C0:3C:F2:55:69:33:EC:CE:CC:1F:BC:97
+	SKI: 53:AB:95:F9:43:D4:9F:D8:6A:1B:92:C9:27:E2:07:81:8D:7C:30:DD
+	Valid from: 2026-12-08T16:04:05+0000
+	     until: 2036-12-05T16:04:04+0000
+	Key usages: cert sign, crl sign, digital signature
+	Extended usages: server auth
+	Basic constraints: valid, is a CA certificate, max path length 0
+	SANs (0):
+	1 AIA:
+		http://cert.ssl.com/SSL.com-TLS-T-ECC-R2.cer
+CERTIFICATE
+Subject: /Cloudflare TLS Issuing ECC CA 7/C=US/O=SSL Corporation
+Issuer: /SSL.com TLS Transit ECC CA R2/C=US/O=SSL Corporation
+	Signature algorithm: ECDSA / SHA384
+Details:
+	Public key: ECDSA-secp384r1
+	Serial number: 8750051211093581598588242813954472929
+	AKI: 32:A2:C7:D8:58:8B:FF:7F:C0:3C:F2:55:69:33:EC:CE:CC:1F:BC:97
+	SKI: EF:FD:6D:4F:AB:1F:28:4C:D3:0E:26:EB:4E:0B:99:5A:C6:AB:C9:73
+	Valid from: 2026-12-08T16:05:15+0000
+	     until: 2036-12-05T16:05:14+0000
+	Key usages: cert sign, crl sign, digital signature
+	Extended usages: server auth
+	Basic constraints: valid, is a CA certificate, max path length 0
+	SANs (0):
+	1 AIA:
+		http://cert.ssl.com/SSL.com-TLS-T-ECC-R2.cer
+CERTIFICATE
+Subject: /Cloudflare TLS Issuing ECC CA 8/C=US/O=SSL Corporation
+Issuer: /SSL.com TLS Transit ECC CA R2/C=US/O=SSL Corporation
+	Signature algorithm: ECDSA / SHA384
+Details:
+	Public key: ECDSA-secp384r1
+	Serial number: 32666390209474983545068383752588820096
+	AKI: 32:A2:C7:D8:58:8B:FF:7F:C0:3C:F2:55:69:33:EC:CE:CC:1F:BC:97
+	SKI: 3C:BF:B6:A6:79:C9:51:72:E7:B1:85:D1:3D:39:B9:E6:76:7E:B6:9F
+	Valid from: 2026-12-08T16:06:11+0000
+	     until: 2036-12-05T16:06:10+0000
+	Key usages: cert sign, crl sign, digital signature
+	Extended usages: server auth
+	Basic constraints: valid, is a CA certificate, max path length 0
+	SANs (0):
+	1 AIA:
+		http://cert.ssl.com/SSL.com-TLS-T-ECC-R2.cer
