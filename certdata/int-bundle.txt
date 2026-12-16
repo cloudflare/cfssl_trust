@@ -22925,3 +22925,156 @@ Details:
 	SANs (0):
 	1 AIA:
 		http://cert.ssl.com/SSL.com-TLS-T-ECC-R2.cer
+CERTIFICATE
+Subject: /WE6/C=US/O=Google Trust Services
+Issuer: /GTS Root R4/C=US/O=Google Trust Services LLC
+	Signature algorithm: ECDSA / SHA384
+Details:
+	Public key: ECDSA-secp384r1
+	Serial number: 179665097332607736588162044057249460991
+	AKI: 80:4C:D6:EB:74:FF:49:36:A3:D5:D8:FC:B5:3E:C5:6A:F0:94:1D:8C
+	SKI: 98:4B:CA:65:96:40:F3:89:0E:E0:FE:AE:CA:6E:10:F5:9D:2A:0D:00
+	Valid from: 2026-12-15T09:00:00+0000
+	     until: 2029-10-24T14:00:00+0000
+	Key usages: cert sign, crl sign, digital signature
+	Extended usages: server auth
+	Basic constraints: valid, is a CA certificate, max path length 0
+	SANs (0):
+	1 AIA:
+		http://i.pki.goog/r4.crt
+CERTIFICATE
+Subject: /WE7/C=US/O=Google Trust Services
+Issuer: /GTS Root R4/C=US/O=Google Trust Services LLC
+	Signature algorithm: ECDSA / SHA384
+Details:
+	Public key: ECDSA-secp384r1
+	Serial number: 179665097338227497909152119537693649242
+	AKI: 80:4C:D6:EB:74:FF:49:36:A3:D5:D8:FC:B5:3E:C5:6A:F0:94:1D:8C
+	SKI: D2:A9:6A:84:53:B3:92:BE:74:B2:2A:F0:D0:CF:EE:4E:03:95:A0:8B
+	Valid from: 2026-12-15T09:00:00+0000
+	     until: 2029-10-24T14:00:00+0000
+	Key usages: cert sign, crl sign, digital signature
+	Extended usages: server auth
+	Basic constraints: valid, is a CA certificate, max path length 0
+	SANs (0):
+	1 AIA:
+		http://i.pki.goog/r4.crt
+CERTIFICATE
+Subject: /WE8/C=US/O=Google Trust Services
+Issuer: /GTS Root R4/C=US/O=Google Trust Services LLC
+	Signature algorithm: ECDSA / SHA384
+Details:
+	Public key: ECDSA-secp384r1
+	Serial number: 179665097371122409026645574434196784129
+	AKI: 80:4C:D6:EB:74:FF:49:36:A3:D5:D8:FC:B5:3E:C5:6A:F0:94:1D:8C
+	SKI: E0:C0:57:7D:8C:3D:DE:87:88:5F:03:CB:C9:8A:32:12:A9:6D:2C:63
+	Valid from: 2026-12-15T09:00:00+0000
+	     until: 2029-10-24T14:00:00+0000
+	Key usages: cert sign, crl sign, digital signature
+	Extended usages: server auth
+	Basic constraints: valid, is a CA certificate, max path length 0
+	SANs (0):
+	1 AIA:
+		http://i.pki.goog/r4.crt
+CERTIFICATE
+Subject: /WE9/C=US/O=Google Trust Services
+Issuer: /GTS Root R4/C=US/O=Google Trust Services LLC
+	Signature algorithm: ECDSA / SHA384
+Details:
+	Public key: ECDSA-secp384r1
+	Serial number: 179665097305092517099374217374876704416
+	AKI: 80:4C:D6:EB:74:FF:49:36:A3:D5:D8:FC:B5:3E:C5:6A:F0:94:1D:8C
+	SKI: 59:2F:E3:5D:9E:E1:05:3B:C7:A6:C8:CA:C8:B9:88:4D:5D:25:BD:F9
+	Valid from: 2026-12-15T09:00:00+0000
+	     until: 2029-10-24T14:00:00+0000
+	Key usages: cert sign, crl sign, digital signature
+	Extended usages: server auth
+	Basic constraints: valid, is a CA certificate, max path length 0
+	SANs (0):
+	1 AIA:
+		http://i.pki.goog/r4.crt
+CERTIFICATE
+Subject: /WR6/C=US/O=Google Trust Services
+Issuer: /GTS Root R1/C=US/O=Google Trust Services LLC
+	Signature algorithm: RSA / SHA384
+Details:
+	Public key: RSA-4096
+	Serial number: 179665097320332524608793391396140647093
+	AKI: E4:AF:2B:26:71:1A:2B:48:27:85:2F:52:66:2C:EF:F0:89:13:71:3E
+	SKI: D0:CE:4B:DF:5B:06:32:84:B1:90:70:82:61:48:6B:EA:74:9E:21:4F
+	Valid from: 2026-12-15T09:00:00+0000
+	     until: 2029-10-24T14:00:00+0000
+	Key usages: cert sign, crl sign, digital signature
+	Extended usages: server auth
+	Basic constraints: valid, is a CA certificate, max path length 0
+	SANs (0):
+	1 AIA:
+		http://i.pki.goog/r1.crt
+CERTIFICATE
+Subject: /WR7/C=US/O=Google Trust Services
+Issuer: /GTS Root R1/C=US/O=Google Trust Services LLC
+	Signature algorithm: RSA / SHA384
+Details:
+	Public key: RSA-4096
+	Serial number: 179665097344544085485586536622571118378
+	AKI: E4:AF:2B:26:71:1A:2B:48:27:85:2F:52:66:2C:EF:F0:89:13:71:3E
+	SKI: C9:7A:5B:1B:2F:03:E8:14:E4:72:2A:06:D9:1D:BD:A4:26:29:4E:CC
+	Valid from: 2026-12-15T09:00:00+0000
+	     until: 2029-10-24T14:00:00+0000
+	Key usages: cert sign, crl sign, digital signature
+	Extended usages: server auth
+	Basic constraints: valid, is a CA certificate, max path length 0
+	SANs (0):
+	1 AIA:
+		http://i.pki.goog/r1.crt
+CERTIFICATE
+Subject: /WR8/C=US/O=Google Trust Services
+Issuer: /GTS Root R1/C=US/O=Google Trust Services LLC
+	Signature algorithm: RSA / SHA384
+Details:
+	Public key: RSA-4096
+	Serial number: 179665097317058631908968496599917489323
+	AKI: E4:AF:2B:26:71:1A:2B:48:27:85:2F:52:66:2C:EF:F0:89:13:71:3E
+	SKI: B5:77:35:21:F9:27:97:0E:C9:96:9E:F4:39:31:92:CF:14:40:03:AB
+	Valid from: 2026-12-15T09:00:00+0000
+	     until: 2029-10-24T14:00:00+0000
+	Key usages: cert sign, crl sign, digital signature
+	Extended usages: server auth
+	Basic constraints: valid, is a CA certificate, max path length 0
+	SANs (0):
+	1 AIA:
+		http://i.pki.goog/r1.crt
+CERTIFICATE
+Subject: /WR9/C=US/O=Google Trust Services
+Issuer: /GTS Root R1/C=US/O=Google Trust Services LLC
+	Signature algorithm: RSA / SHA384
+Details:
+	Public key: RSA-4096
+	Serial number: 179665097332941925134717695940124256569
+	AKI: E4:AF:2B:26:71:1A:2B:48:27:85:2F:52:66:2C:EF:F0:89:13:71:3E
+	SKI: FD:75:6B:51:4C:DD:D0:C8:E8:C1:50:84:52:23:33:AD:64:C4:59:BD
+	Valid from: 2026-12-15T09:00:00+0000
+	     until: 2029-10-24T14:00:00+0000
+	Key usages: cert sign, crl sign, digital signature
+	Extended usages: server auth
+	Basic constraints: valid, is a CA certificate, max path length 0
+	SANs (0):
+	1 AIA:
+		http://i.pki.goog/r1.crt
+CERTIFICATE
+Subject: /WE10/C=US/O=Google Trust Services
+Issuer: /GTS Root R3/C=US/O=Google Trust Services LLC
+	Signature algorithm: ECDSA / SHA384
+Details:
+	Public key: ECDSA-secp384r1
+	Serial number: 179665097309866265719374082509067836694
+	AKI: C1:F1:26:BA:A0:2D:AE:85:81:CF:D3:F1:2A:12:BD:B8:0A:67:FD:BC
+	SKI: 55:2F:80:62:EE:C7:2B:65:7A:D2:50:EE:86:2E:00:67:2F:D6:3C:3B
+	Valid from: 2026-12-15T09:00:00+0000
+	     until: 2029-10-24T14:00:00+0000
+	Key usages: cert sign, crl sign, digital signature
+	Extended usages: server auth
+	Basic constraints: valid, is a CA certificate, max path length 0
+	SANs (0):
+	1 AIA:
+		http://i.pki.goog/r3.crt
