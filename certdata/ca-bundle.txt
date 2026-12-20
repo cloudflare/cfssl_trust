@@ -1019,20 +1019,6 @@ Details:
 	Basic constraints: valid, is a CA certificate
 	SANs (0):
 CERTIFICATE
-Subject: /C=GB/O=Trustis Limited/OU=Trustis EVS Root CA
-Issuer: /C=GB/O=Trustis Limited/OU=Trustis EVS Root CA
-	Signature algorithm: RSA / SHA1
-Details:
-	Public key: RSA-2048
-	Serial number: 47885356837706409453996273711456715368
-	AKI: 79:2D:73:96:CE:B2:7D:5A:73:0E:87:56:29:31:C5:28:F2:ED:A5:5F
-	SKI: 79:2D:73:96:CE:B2:7D:5A:73:0E:87:56:29:31:C5:28:F2:ED:A5:5F
-	Valid from: 2007-01-09T12:00:01+0000
-	     until: 2027-01-09T11:56:00+0000
-	Key usages: cert sign, crl sign
-	Basic constraints: valid, is a CA certificate
-	SANs (0):
-CERTIFICATE
 Subject: /Registradores de España - CA Raíz/C=ES/O=Colegio de Registradores
     de la Propiedad y Mercantiles de España/OU=Certificado Propio
 Issuer: /Registradores de España - CA Raíz/C=ES/O=Colegio de Registradores
