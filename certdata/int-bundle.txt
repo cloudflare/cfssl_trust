@@ -1,24 +1,5 @@
 --int-bundle.crt ---
 CERTIFICATE
-Subject: /EC-GENCAT/C=ES/O=Agencia Catalana de Certificacio (NIF
-    Q-0801176-I)/OU=Serveis Publics de Certificacio ECV-1/OU=Vegeu
-    https://www.catcert.net/verCIC-1  (c)03/OU=Generalitat de Catalunya
-Issuer: /EC-ACC/C=ES/O=Agencia Catalana de Certificacio (NIF
-    Q-0801176-I)/OU=Serveis Publics de Certificacio/OU=Vegeu
-    https://www.catcert.net/verarrel (c)03/OU=Jerarquia Entitats de
-    Certificacio Catalanes
-	Signature algorithm: RSA / SHA1
-Details:
-	Public key: RSA-2048
-	Serial number: 43517894977975666787701712876307936290
-	AKI: A0:C3:8B:44:AA:37:A5:45:BF:97:80:5A:D1:F1:78:A2:9B:E9:5D:8D
-	SKI: 31:6A:5C:0A:46:4E:37:AF:42:E3:B0:60:2B:0C:0F:2D:2F:93:DF:14
-	Valid from: 2003-01-08T11:29:32+0000
-	     until: 2027-01-07T22:59:59+0000
-	Key usages: cert sign, crl sign
-	Basic constraints: valid, is a CA certificate
-	SANs (1): email:ec_gencat@catcert.net
-CERTIFICATE
 Subject: /Chambers of Commerce Root/C=EU/O=AC Camerfirma SA CIF
     A82743287/OU=http://www.chambersign.org
 Issuer: /Chambers of Commerce Root/C=EU/O=AC Camerfirma SA CIF
@@ -924,25 +905,6 @@ Details:
 	Key usages: cert sign, crl sign
 	Basic constraints: valid, is a CA certificate
 	SANs (1): email:ec_acc@catcert.net
-CERTIFICATE
-Subject: /EC-GENCAT/C=ES/O=Agencia Catalana de Certificacio (NIF
-    Q-0801176-I)/OU=Serveis Publics de Certificacio ECV-1/OU=Vegeu
-    https://www.catcert.net/verCIC-1  (c)03/OU=Generalitat de Catalunya
-Issuer: /EC-ACC/C=ES/O=Agencia Catalana de Certificacio (NIF
-    Q-0801176-I)/OU=Serveis Publics de Certificacio/OU=Vegeu
-    https://www.catcert.net/verarrel (c)03/OU=Jerarquia Entitats de
-    Certificacio Catalanes
-	Signature algorithm: RSA / SHA256
-Details:
-	Public key: RSA-2048
-	Serial number: 46054223016645167970449017371592943185
-	AKI: A0:C3:8B:44:AA:37:A5:45:BF:97:80:5A:D1:F1:78:A2:9B:E9:5D:8D
-	SKI: 31:6A:5C:0A:46:4E:37:AF:42:E3:B0:60:2B:0C:0F:2D:2F:93:DF:14
-	Valid from: 2012-04-17T09:39:18+0000
-	     until: 2027-01-07T22:59:59+0000
-	Key usages: cert sign, crl sign
-	Basic constraints: valid, is a CA certificate
-	SANs (1): email:ec_gencat@catcert.net
 CERTIFICATE
 Subject: /NetLock Közjegyzői (Class A) Tanúsítványkiadó/C=HU/O=NetLock
     Kft./OU=Tanúsítványkiadók (Certification Services)/L=Budapest
